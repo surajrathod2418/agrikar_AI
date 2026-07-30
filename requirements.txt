@@ -1,0 +1,11 @@
+geopy
+streamlit
+tensorflow
+pandas
+numpy
+matplotlib
+scikit-learn
+opencv-python-headless
+folium
+streamlit-folium
+geopy
