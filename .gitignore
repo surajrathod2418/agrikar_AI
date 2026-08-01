@@ -1,0 +1,43 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+venv/
+.venv/
+env/
+.env
+
+# ===== Secrets & Credentials =====
+.streamlit/secrets.toml
+*.pem
+*.key
+*.env
+
+# ===== Models & Large Artifacts =====
+*.keras
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.onnx
+
+# ===== Streamlit =====
+.streamlit/
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ===== Test scripts & temp files =====
+test_*.py
+verify_*.py
+fix_chat.py
+tmp/
+temp/
+
