@@ -180,11 +180,16 @@ https://youtu.be/your-video-link
 ## 👨‍💻 Developer
 
 **Shrinivas Mattur**
-
 Information Science & Engineering
-
 National Institute of Engineering (NIE), Mysuru
 
+**Akash Hubballi**
+Computer Science & Engineering
+GITAM School of Technology, Bangalore
+
+**Surajkumar Rathod**
+Computer Science & Engineering
+GITAM School of Technology, Bangalore
 ---
 
 ## 📄 License
