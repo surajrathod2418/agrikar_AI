@@ -1,0 +1,15 @@
+version: 1
+
+services:
+  - type: web
+    name: agrikar-ai
+    env: python
+    plan: free
+    repo: https://github.com/shrinivasmattur/agrikar_AI
+    branch: main
+    buildCommand: pip install -r requirements.txt
+    startCommand: streamlit run soil_app.py --server.port $PORT --server.headless true
+    healthCheckPath: /
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
