@@ -14,7 +14,6 @@ env/
 .streamlit/secrets.toml
 *.pem
 *.key
-*.env
 
 # ===== Models & Large Artifacts =====
 *.keras
@@ -23,9 +22,6 @@ env/
 *.joblib
 *.pt
 *.onnx
-
-# ===== Streamlit =====
-.streamlit/
 
 # ===== IDE / OS =====
 .vscode/
@@ -40,4 +36,3 @@ verify_*.py
 fix_chat.py
 tmp/
 temp/
-
