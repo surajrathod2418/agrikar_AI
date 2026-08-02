@@ -192,14 +192,6 @@ Computer Science & Engineering
 GITAM School of Technology, Bangalore
 
 
-**Akash Hubballi**
-**Computer Science & Engineering**
-**GITAM School of Technology, Bangalore**
-
-**Surajkumar Rathod**
-**Computer Science & Engineering**
-**GITAM School of Technology, Bangalore**
-
 
 ---
 
