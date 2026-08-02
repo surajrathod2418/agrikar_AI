@@ -7,7 +7,7 @@ An AI-powered web application that analyzes soil images, recommends suitable ind
 
 ## 📖 Overview
 
-This project helps farmers identify suitable indigenous fruit crops based on soil characteristics and location. It also detects leaf diseases from uploaded images and provides treatment recommendations.
+Farmers cultivating indigenous medicinal fruit crops such as Wood Apple, Ramphal, and Lakshmanphal lack reliable digital support for soil suitability, disease detection, and cultivation guidance, limiting their adoption for medicinal and commercial use.
 
 The application promotes sustainable agriculture by encouraging the cultivation of indigenous fruit crops like:
 
@@ -25,6 +25,7 @@ The application promotes sustainable agriculture by encouraging the cultivation 
 - 🌱 Smart Plant Recommendation
 - 🍃 Leaf Disease Detection
 - 💊 Disease Cure Suggestions
+- 🌾 Agri Chatbot
 - 📊 User-Friendly Streamlit Interface
 
 ---
@@ -36,6 +37,7 @@ The application promotes sustainable agriculture by encouraging the cultivation 
 - Soil Analysis
 - AI-based Crop Recommendation
 - Seasonal Crop Recommendation
+- ChatBot
 
 ---
 
@@ -63,7 +65,7 @@ The application promotes sustainable agriculture by encouraging the cultivation 
 - Git
 - GitHub
 - VS Code
-- Google gemini
+- Google gemini LLM
 
 ---
 
@@ -90,7 +92,7 @@ soil_app_project/
 Clone the repository
 
 ```bash
-git clone https://github.com/shrinivasmattur/soil_app_project.git
+https://github.com/shrinivasmattur/agrikar_AI
 ```
 
 Go to project folder
@@ -169,7 +171,6 @@ https://youtu.be/your-video-link
 
 ## 📈 Future Enhancements
 
-- AI Chatbot for farmers
 - Live Weather API Integration
 - Market Price Prediction
 - Fertilizer Recommendation
