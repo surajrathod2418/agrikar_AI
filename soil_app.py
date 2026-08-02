@@ -4,6 +4,7 @@ import matplotlib.pyplot as plt
 import streamlit as st
 from PIL import Image
 import os
+from pathlib import Path
 import folium
 from folium.plugins import MarkerCluster
 from streamlit_folium import st_folium
@@ -30,13 +31,31 @@ karnataka_soils = {
 # ---------------------------
 # Plant Recommendations Data
 # ---------------------------
-# Helper to load local images
+# Helper to load local images reliably from the app directory
+BASE_DIR = Path(__file__).resolve().parent
+
+
 def load_local_image(file_name):
-    if os.path.exists(file_name):
-        try:
-            return Image.open(file_name)
-        except Exception:
-            return None
+    if not file_name:
+        return None
+
+    candidates = []
+    if os.path.isabs(file_name):
+        candidates.append(Path(file_name))
+    else:
+        candidates.extend([
+            Path(file_name),
+            BASE_DIR / file_name,
+            Path.cwd() / file_name,
+        ])
+
+    for candidate in candidates:
+        if candidate.exists():
+            try:
+                return Image.open(candidate)
+            except Exception:
+                return None
+
     return None
 
 plants = {
