@@ -180,6 +180,8 @@ https://youtu.be/your-video-link
 ## 👨‍💻 Developer
 
 **Shrinivas Mattur**
+**Akash Hubballi**
+**Surajkumar Rathod**
 
 Information Science & Engineering
 
