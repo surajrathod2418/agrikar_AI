@@ -63,6 +63,7 @@ The application promotes sustainable agriculture by encouraging the cultivation 
 - Git
 - GitHub
 - VS Code
+- Google gemini
 
 ---
 
@@ -74,6 +75,7 @@ soil_app_project/
 ├── soil_app.py
 ├── app_info.py
 ├── disease_detection.py
+├── farmer_Chatbot.py
 ├── requirements.txt
 ├── README.md
 ├── models/
